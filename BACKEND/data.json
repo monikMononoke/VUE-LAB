@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Pancakes with syrup",
+    "day": "Monday",
+    "isFavorite": true
+  },
+  {
+    "id": 2,
+    "name": "Oatmeal with fruits",
+    "day": "Tuesday",
+    "isFavorite": false
+  },
+  {
+    "id": 3,
+    "name": "Turkey sandwich",
+    "day": "Tuesday",
+    "isFavorite": false
+  },
+  {
+    "id": 4,
+    "name": "Scrambled eggs and toast",
+    "day": "Wednesday",
+    "isFavorite": true
+  },
+  {
+    "id": 5,
+    "name": "Caesar salad",
+    "day": "Wednesday",
+    "isFavorite": true
+  },
+  {
+    "id": 6,
+    "name": "Yogurt with granola",
+    "day": "Thursday",
+    "isFavorite": false
+  },
+  {
+    "id": 7,
+    "name": "Veggie wrap",
+    "day": "Thursday",
+    "isFavorite": false
+  },
+  {
+    "id": 8,
+    "name": "French toast",
+    "day": "Friday",
+    "isFavorite": true
+  },
+  {
+    "id": 9,
+    "name": "Sushi rolls",
+    "day": "Friday",
+    "isFavorite": true
+  },
+  {
+    "id": 10,
+    "name": "Waffles with berries",
+    "day": "Saturday",
+    "isFavorite": false
+  },
+  {
+    "id": 11,
+    "name": "Burger and fries",
+    "day": "Saturday",
+    "isFavorite": false
+  },
+  {
+    "id": 12,
+    "name": "Eggs Benedict",
+    "day": "Sunday",
+    "isFavorite": true
+  },
+  {
+    "id": 13,
+    "name": "Pasta Carbonara",
+    "day": "Sunday",
+    "isFavorite": true
+  }
+]

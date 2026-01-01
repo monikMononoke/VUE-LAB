@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+* {
+  @apply box-border;
+}
+
+body {
+  @apply m-0 p-0 box-border bg-[#FFF3CD] min-h-screen;
+}
+
+.header {
+  @apply bg-[#FFD27A] p-4 h-min flex flex-col justify-center items-center w-full;
+}
+.header-container {
+  @apply w-full flex flex-col items-center justify-center max-w-10/12 mx-auto;
+}
+
+.header-title {
+  @apply w-full flex flex-row items-center justify-between mx-auto cursor-pointer;
+}
+
+.header-form {
+  @apply w-full inline-flex flex-col justify-start items-start gap-4;
+
+  form {
+    @apply w-full shadow-md my-4 bg-white rounded p-4;
+  }
+
+  label {
+    @apply block mb-1 text-zinc-800 font-semibold;
+  }
+
+  input,
+  select {
+    @apply bg-gray-50 border border-gray-400 mb-2 p-2 rounded w-full;
+  }
+}
+
+button {
+  @apply cursor-pointer;
+}
